@@ -5,7 +5,7 @@
   viewBox="0 0 1000 340"
   role="img"
   aria-labelledby="title description"
-  data-fingerprint="a33c971d70c85ede278cd8fd0fa62dc30e64997877d721840ec276062972f20c">
+  data-fingerprint="6cfb32915ae1a34d4ebf66d5ade9cdf0dda04ac76b711539d88d751a05e09a57">
 
   <title id="title">
     ViB404 GitHub statistics
@@ -229,7 +229,7 @@
       y="120"
       text-anchor="end"
       class="stat-value">
-      155
+      156
     </text>
     
 
@@ -382,7 +382,7 @@
       y="204"
       text-anchor="end"
       class="stat-value">
-      319
+      321
     </text>
     
 
@@ -400,70 +400,70 @@
             <rect
               x="535.00"
               y="98"
-              width="281.01"
+              width="275.35"
               height="7"
               fill="#3178c6"
             />
             
 
             <rect
-              x="816.01"
+              x="810.35"
               y="98"
-              width="71.65"
+              width="68.16"
               height="7"
               fill="#dea584"
             />
             
 
             <rect
-              x="887.67"
+              x="878.52"
               y="98"
-              width="28.78"
+              width="27.38"
               height="7"
               fill="#3572A5"
             />
             
 
             <rect
-              x="916.45"
+              x="905.90"
               y="98"
-              width="12.32"
+              width="14.12"
               height="7"
               fill="#663399"
             />
             
 
             <rect
-              x="928.77"
+              x="920.01"
               y="98"
-              width="5.43"
+              width="8.68"
+              height="7"
+              fill="#41b883"
+            />
+            
+
+            <rect
+              x="928.69"
+              y="98"
+              width="5.16"
               height="7"
               fill="#f1e05a"
             />
             
 
             <rect
-              x="934.20"
+              x="933.86"
               y="98"
-              width="2.38"
+              width="2.89"
               height="7"
               fill="#e34c26"
             />
             
 
             <rect
-              x="936.58"
+              x="936.75"
               y="98"
-              width="1.87"
-              height="7"
-              fill="#b07219"
-            />
-            
-
-            <rect
-              x="938.45"
-              y="98"
-              width="1.55"
+              width="3.25"
               height="7"
               fill="#8b949e"
             />
@@ -490,7 +490,7 @@
               y="132"
               text-anchor="end"
               class="legend-value">
-              69.4%
+              68.0%
             </text>
             
 
@@ -513,7 +513,7 @@
               y="132"
               text-anchor="end"
               class="legend-value">
-              17.7%
+              16.8%
             </text>
             
 
@@ -536,7 +536,7 @@
               y="158"
               text-anchor="end"
               class="legend-value">
-              7.1%
+              6.8%
             </text>
             
 
@@ -559,7 +559,7 @@
               y="158"
               text-anchor="end"
               class="legend-value">
-              3.0%
+              3.5%
             </text>
             
 
@@ -567,18 +567,41 @@
               cx="540"
               cy="179"
               r="4"
-              fill="#f1e05a"
+              fill="#41b883"
             />
 
             <text
               x="552"
               y="184"
               class="legend-label">
-              JavaScript
+              Vue
             </text>
 
             <text
               x="710"
+              y="184"
+              text-anchor="end"
+              class="legend-value">
+              2.1%
+            </text>
+            
+
+            <circle
+              cx="740"
+              cy="179"
+              r="4"
+              fill="#f1e05a"
+            />
+
+            <text
+              x="752"
+              y="184"
+              class="legend-label">
+              JavaScript
+            </text>
+
+            <text
+              x="910"
               y="184"
               text-anchor="end"
               class="legend-value">
@@ -587,40 +610,17 @@
             
 
             <circle
-              cx="740"
-              cy="179"
-              r="4"
-              fill="#e34c26"
-            />
-
-            <text
-              x="752"
-              y="184"
-              class="legend-label">
-              HTML
-            </text>
-
-            <text
-              x="910"
-              y="184"
-              text-anchor="end"
-              class="legend-value">
-              0.6%
-            </text>
-            
-
-            <circle
               cx="540"
               cy="205"
               r="4"
-              fill="#b07219"
+              fill="#e34c26"
             />
 
             <text
               x="552"
               y="210"
               class="legend-label">
-              Java
+              HTML
             </text>
 
             <text
@@ -628,7 +628,7 @@
               y="210"
               text-anchor="end"
               class="legend-value">
-              0.5%
+              0.7%
             </text>
             
 
@@ -651,7 +651,7 @@
               y="210"
               text-anchor="end"
               class="legend-value">
-              0.4%
+              0.8%
             </text>
             
 
@@ -714,7 +714,7 @@
     y="278"
     text-anchor="middle"
     class="metric-number">
-    430
+    432
   </text>
 
   <text
@@ -761,7 +761,7 @@
     y="278"
     text-anchor="middle"
     class="metric-number">
-    1
+    2
   </text>
 
   <text
@@ -841,6 +841,6 @@
     y="327"
     text-anchor="end"
     class="updated">
-    Updated 2026-12-19 05:06 UTC
+    Updated 2026-12-20 12:09 UTC
   </text>
 </svg>
